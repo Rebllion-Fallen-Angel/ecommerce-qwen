@@ -146,7 +146,7 @@ const MinimalistHomePage = () => {
               <input
                 type="email"
                 placeholder="your@email.com"
-                className="flex-grow px-4 py-3 border border-gray-200 rounded-full text-sm focus:outline-none focus:ring-1 focus:ring-gray-300"
+                className="grow px-4 py-3 border border-gray-200 rounded-full text-sm focus:outline-none focus:ring-1 focus:ring-gray-300"
               />
               <button className="px-6 py-3 bg-black text-white rounded-full text-sm hover:bg-gray-800 transition-colors whitespace-nowrap">
                 Subscribe
