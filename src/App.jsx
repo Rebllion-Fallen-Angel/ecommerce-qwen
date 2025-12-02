@@ -25,8 +25,8 @@ const HomePage = () => {
     <div className="min-h-screen bg-gray-50">
       {/* Header */}
       <header className="bg-white shadow-sm sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
+        <div className="container mx-auto px-4 py-4 ">
+          <div className="flex items-center justify-between ">
             {/* Logo */}
             <div className="text-2xl font-bold text-indigo-600">Wqen</div>
             
@@ -36,7 +36,7 @@ const HomePage = () => {
                 <a 
                   key={item}
                   href="#" 
-                  className={`font-medium ${item === 'Home' ? 'text-indigo-600' : 'text-gray-600 hover:text-indigo-500'}`}
+                  className={`font-medium ${item === 'Home' ? 'text-indigo-600' : 'text-black hover:text-indigo-500'}`}
                 >
                   {item}
                 </a>
@@ -116,8 +116,8 @@ const HomePage = () => {
       </header>
 
       {/* Hero Section */}
-      <section className="bg-linear-to-r from-indigo-500 to-purple-600 py-16">
-        <div className="container mx-auto px-4 text-center">
+      <section className="bg-linear-to-r from-indigo-500 to-purple-600 py-16 ">
+        <div className="container mx-auto px-4 text-center ">
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">Summer Sale is Live!</h1>
           <p className="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">
             Get up to 50% off on selected items. Free shipping on orders over $50.
@@ -153,18 +153,18 @@ const HomePage = () => {
       </section>
 
       {/* Featured Products */}
-      <section className="py-12 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="flex justify-between items-center mb-8">
+      <section className="py-12 bg-gray-50 ">
+        <div className="container mx-auto px-4 ">
+          <div className="flex justify-between items-center mb-8 ">
             <h2 className="text-3xl font-bold">Featured Products</h2>
             <a href="#" className="text-indigo-600 font-medium hover:underline">View All</a>
           </div>
           
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ">
             {featuredProducts.map((product) => (
               <div 
                 key={product.id}
-                className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300"
+                className="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-300 "
               >
                 <div className="relative">
                   <img 
@@ -192,7 +192,7 @@ const HomePage = () => {
       </section>
 
       {/* Newsletter */}
-      <section className="py-12 bg-indigo-50">
+      <section className="py-12 bg-indigo-50 ">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-4">Join Our Newsletter</h2>
           <p className="text-gray-600 max-w-2xl mx-auto mb-6">
@@ -212,9 +212,9 @@ const HomePage = () => {
       </section>
 
       {/* Footer */}
-      <footer className="bg-gray-800 text-white py-12">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <footer className="bg-gray-800 text-white py-12 ">
+        <div className="container mx-auto px-4 ">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8 ">
             <div>
               <h3 className="text-xl font-bold mb-4">Qwen</h3>
               <p className="text-gray-400">
